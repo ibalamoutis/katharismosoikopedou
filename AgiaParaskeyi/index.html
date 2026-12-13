@@ -47,7 +47,13 @@
 function closeGrassService(){document.getElementById('grassModal').style.display='none';}
     function showOffer(){document.getElementById('offerModal').style.display='flex';}
     function closeOffer(){document.getElementById('offerModal').style.display='none';}
+function showTractorService(){
+    document.getElementById('tractorModal').style.display='flex';
+}
 
+function closeTractorService(){
+    document.getElementById('tractorModal').style.display='none';
+}
 	  
   </script>
  <script type="application/ld+json">
@@ -176,6 +182,63 @@ function closeGrassService(){document.getElementById('grassModal').style.display
   </div>
 
 </div>
+
+
+<!-- ΝΕΑ ΥΠΗΡΕΣΙΑ: ΚΑΤΑΣΤΡΟΦΕΑΣ ΜΕ ΤΡΑΚΤΕΡ -->
+
+<div id="tractorModal" style="display:none; position:fixed; inset:0; width:100%; height:100%; box-sizing:border-box; padding:16px; overflow-y:auto; background-color:rgba(0,0,0,.65); z-index:1001; justify-content:center; align-items:center;">
+
+  <div style="background:white; padding:18px; border-radius:15px; text-align:center; box-shadow:0 0 20px rgba(0,0,0,.35); max-width:460px; width:100%; max-height:calc(100vh - 32px); overflow-y:auto; box-sizing:border-box;">
+
+    <!-- Πράσινη κορδέλα -->
+    <div style="display:inline-block; background:#28a745; color:white; padding:6px 16px; border-radius:20px; font-size:14px; font-weight:bold; margin-bottom:12px;">
+      🚜 ΝΕΑ ΥΠΗΡΕΣΙΑ
+    </div>
+
+    <!-- Φωτογραφία τρακτέρ -->
+    <img src="tractor-katastrofeas.webp"
+         alt="Τρακτέρ με επαγγελματικό καταστροφέα χόρτων"
+         style="width:100%; max-width:360px; max-height:230px; object-fit:contain; display:block; margin:0 auto 12px; border:3px solid #28a745; border-radius:12px; box-shadow:0 5px 12px rgba(0,0,0,.2);">
+
+    <!-- Τίτλος -->
+    <h3 style="font-size:21px; color:#222; margin:0 0 12px; line-height:1.3;">
+      ΚΑΤΑΣΤΡΟΦΕΑΣ<br>ΜΕ ΤΡΑΚΤΕΡ
+    </h3>
+
+    <!-- Πλεονεκτήματα -->
+    <div style="text-align:left; font-size:16px; line-height:1.6; margin-bottom:14px;">
+
+      ✅ Ιδανικό για μεγάλες εκτάσεις, χωράφια και αγροτεμάχια<br>
+
+      ✅ Καθαρισμός πυκνής και ψηλής βλάστησης<br>
+
+      ✅ Θρυμματισμός της κομμένης βλάστησης επί τόπου<br>
+
+      ✅ Γρήγορη και αποτελεσματική εργασία σε κατάλληλα διαμορφωμένους χώρους<br>
+
+      ✅ Ισχυρός επαγγελματικός εξοπλισμός για απαιτητικές εργασίες<br>
+
+      ✅ Η δυνατότητα πρόσβασης και το κατάλληλο μηχάνημα εκτιμώνται ανάλογα με το έδαφος και τον χώρο
+
+    </div>
+
+    <!-- Τηλέφωνο -->
+    <div style="font-size:22px; color:#28a745; font-weight:bold; margin-bottom:16px;">
+      📞 <a href="tel:6977061929" style="color:#28a745; text-decoration:none;">6977061929</a>
+    </div>
+
+    <!-- Κουμπί κλεισίματος -->
+    <button onclick="closeTractorService()"
+            style="background:#28a745; color:white; border:none; padding:12px 30px; font-size:18px; font-weight:bold; border-radius:8px; cursor:pointer;">
+      ΚΛΕΙΣΙΜΟ
+    </button>
+
+  </div>
+</div>
+
+<!-- ΤΕΛΟΣ ΝΕΑΣ ΥΠΗΡΕΣΙΑΣ -->
+
+	
  <div id="offerModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background-color:rgba(0,0,0,0.6); z-index:1000; justify-content:center; align-items:center;">
     <div style="background:white; padding:30px; border-radius:10px; text-align:center; box-shadow:0 0 10px rgba(0,0,0,0.3); max-width: 400px;">
       <h2 style="color:#d40000; font-size:26px; margin-bottom:20px;">ΠΡΟΣΦΟΡΑ</h2>
@@ -195,6 +258,9 @@ function closeGrassService(){document.getElementById('grassModal').style.display
   <button onclick="showGrassService()" style="background:#28a745; color:white;">
     ΚΟΠΗ ΧΟΡΤΩΝ ΜΕ ΚΑΤΑΣΤΡΟΦΕΑ
   </button>
+	  <button onclick="showTractorService()" style="background:#28a745; color:white;">
+    ΚΑΤΑΣΤΡΟΦΕΑΣ ΜΕ ΤΡΑΚΤΕΡ
+</button>
 	    <button onclick="showOffer()">ΠΡΟΣΦΟΡΑ</button>
 </div>
 
